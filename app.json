@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "RecipeBook",
+    "slug": "recipebook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "recipebook",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.recipebook.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "RecipeBook uses your microphone to let you search recipes by voice.",
+        "NSSpeechRecognitionUsageDescription": "RecipeBook converts your speech to text to find matching recipes."
+      }
+    },
+    "android": {
+      "package": "com.recipebook.app",
+      "permissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-dev-client",
+      [
+        "@react-native-voice/voice",
+        {
+          "microphonePermission": "RecipeBook needs access to your microphone for voice search.",
+          "speechRecognitionPermission": "RecipeBook needs speech recognition to understand what you say."
+        }
+      ]
+    ]
+  }
+}
